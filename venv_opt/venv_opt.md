@@ -49,3 +49,9 @@ uv run main.py
   ```bash
   rm -rf <project_name>
   ```
+- **Free up additional disk space** (remove `uv` cache or downloaded Python versions):
+  ```bash
+  uv cache clean
+  uv python list --only-installed  # check installed Python versions
+  uv python uninstall <version>    # e.g., uv python uninstall 3.12
+  ```
